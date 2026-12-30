@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>naranor — AI agents and LLM tooling</title>
+    <meta
+      name="description"
+      content="Open-source projects by naranor: agent tooling, LLM proxies, and OpenChamber plugins."
+    />
+    <meta property="og:title" content="naranor" />
+    <meta
+      property="og:description"
+      content="Open-source tools for AI agents and LLM infrastructure."
+    />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("naranor-theme");
+          if (stored === "light" || stored === "dark") {
+            document.documentElement.setAttribute("data-theme", stored);
+          }
+        } catch (err) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#projects">Skip to projects</a>
+    <div class="page-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">naranor</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#infra">Infrastructure</a>
+          <a href="#agents">Agents</a>
+          <a href="#openchamber">OpenChamber</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            id="theme-toggle"
+            aria-label="Switch color theme"
+          >
+            <span class="theme-toggle-label">Theme</span>
+          </button>
+          <a
+            class="btn btn-ghost"
+            href="https://github.com/naranor"
+            rel="noopener noreferrer"
+            target="_blank"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero wrap">
+        <p class="eyebrow">Open source · GitHub</p>
+        <h1>naranor</h1>
+        <p class="tagline">
+          Tools for AI coding agents and LLM infrastructure — local search,
+          smarter proxies, and boards where people and agents share one queue.
+        </p>
+        <div class="hero-actions">
+          <a
+            class="btn btn-primary"
+            href="https://github.com/naranor"
+            rel="noopener noreferrer"
+            target="_blank"
+            >View GitHub profile</a
+          >
+          <a class="btn btn-ghost" href="#projects">Browse projects</a>
+        </div>
+        <dl class="hero-meta">
+          <div>
+            <dt>Handle</dt>
+            <dd>@naranor</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Agents · LLM tooling</dd>
+          </div>
+          <div>
+            <dt>Projects</dt>
+            <dd>7 featured</dd>
+          </div>
+        </dl>
+      </section>
+
+      <div id="projects" class="wrap projects">
+        <section class="group" id="infra" aria-labelledby="infra-title">
+          <div class="group-head">
+            <p class="group-kicker">01</p>
+            <h2 id="infra-title">LLM infrastructure and proxies</h2>
+            <p class="group-copy">
+              Routing, context pruning, and local inference for cheaper, more
+              reliable model calls.
+            </p>
+          </div>
+          <div class="card-grid">
+            <article class="card" data-repo="ai-revolver">
+              <div class="card-top">
+                <h3>
+                  <a
+                    href="https://github.com/naranor/ai-revolver"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >AI Revolver</a
+                  >
+                </h3>
+                <span class="lang">Go</span>
+              </div>
+              <p class="card-desc">
+                A smart proxy for free LLM providers.
+              </p>
+              <ul class="tags">
+                <li>llm-proxy</li>
+                <li>routing</li>
+              </ul>
+              <div class="card-foot">
+                <span class="stat" data-stat="stars">1 star</span>
+                <span class="stat" data-stat="updated">Updated 30 Dec 2026</span>
+                <a
+                  class="card-link"
+                  href="https://github.com/naranor/ai-revolver"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repository</a
+                >
+              </div>
+            </article>
+
+            <article class="card" data-repo="wamp-proxy">
+              <div class="card-top">
+                <h3>
+                  <a
+                    href="https://github.com/naranor/wamp-proxy"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >WAMP Proxy</a
+                  >
+                </h3>
+                <span class="lang">Python</span>
+              </div>
+              <p class="card-desc">
+                Prunes redundant messages from LLM history to save up to 50% in
+                token costs while preserving core context.
+              </p>
+              <ul class="tags">
+                <li>llm-proxy</li>
+                <li>context-compression</li>
+                <li>fastapi</li>
+              </ul>
+              <div class="card-foot">
+                <span class="stat" data-stat="stars">1 star</span>
+                <span class="stat" data-stat="updated">Updated 26 May 2026</span>
+                <a
+                  class="card-link"
+                  href="https://github.com/naranor/wamp-proxy"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repository</a
+                >
+              </div>
+            </article>
+
+            <article class="card" data-repo="openvino-gpu-llm-server">
+              <div class="card-top">
+                <h3>
+                  <a
+                    href="https://github.com/naranor/openvino-gpu-llm-server"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >OpenVINO GPU LLM Server</a
+                  >
+                </h3>
+                <span class="lang">Python</span>
+              </div>
+              <p class="card-desc">
+                Experimental OpenAI-compatible API server optimized for LLM
+                inference on Intel integrated GPUs.
+              </p>
+              <ul class="tags">
+                <li>openvino</li>
+                <li>intel-gpu</li>
+                <li>openai-api</li>
+              </ul>
+              <div class="card-foot">
+                <span class="stat" data-stat="stars">1 star</span>
+                <span class="stat" data-stat="updated">Updated 6 Jul 2026</span>
+                <a
+                  class="card-link"
+                  href="https://github.com/naranor/openvino-gpu-llm-server"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repository</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="group" id="agents" aria-labelledby="agents-title">
+          <div class="group-head">
+            <p class="group-kicker">02</p>
+            <h2 id="agents-title">Agent tooling</h2>
+            <p class="group-copy">
+              Search, distill, and edit code with checks that keep agent changes
+              grounded in the real tree.
+            </p>
+          </div>
+          <div class="card-grid">
+            <article class="card" data-repo="agent-coderag">
+              <div class="card-top">
+                <h3>
+                  <a
+                    href="https://github.com/naranor/agent-coderag"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >CodeRAG</a
+                  >
+                </h3>
+                <span class="lang">Python</span>
+              </div>
+              <p class="card-desc">
+                Lightweight semantic code search and distillation for AI coding
+                agents, with a local DuckDB vector index.
+              </p>
+              <ul class="tags">
+                <li>rag</li>
+                <li>semantic-search</li>
+                <li>duckdb</li>
+              </ul>
+              <div class="card-foot">
+                <span class="stat" data-stat="stars">2 stars</span>
+                <span class="stat" data-stat="updated">Updated 28 Dec 2026</span>
+                <a
+                  class="card-link"
+                  href="https://github.com/naranor/agent-coderag"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repository</a
+                >
+              </div>
+            </article>
+
+            <article class="card" data-repo="code-intelligence-skill">
+              <div class="card-top">
+                <h3>
+                  <a
+                    href="https://github.com/naranor/code-intelligence-skill"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Code Intelligence Skill</a
+                  >
+                </h3>
+                <span class="lang">Python</span>
+              </div>
+              <p class="card-desc">
+                Safe, AST-verified code editing and LSP-powered refactoring for
+                AI agents across 50+ languages.
+              </p>
+              <ul class="tags">
+                <li>lsp</li>
+                <li>ast-verification</li>
+                <li>refactoring</li>
+              </ul>
+              <div class="card-foot">
+                <span class="stat" data-stat="stars">1 star</span>
+                <span class="stat" data-stat="updated">Updated 28 Jul 2026</span>
+                <a
+                  class="card-link"
+                  href="https://github.com/naranor/code-intelligence-skill"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repository</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="group"
+          id="openchamber"
+          aria-labelledby="openchamber-title"
+        >
+          <div class="group-head">
+            <p class="group-kicker">03</p>
+            <h2 id="openchamber-title">OpenChamber plugins</h2>
+            <p class="group-copy">
+              Boards and queues that keep people and agents on the same work.
+            </p>
+          </div>
+          <div class="card-grid">
+            <article class="card" data-repo="openchamber-kanban-flow">
+              <div class="card-top">
+                <h3>
+                  <a
+                    href="https://github.com/naranor/openchamber-kanban-flow"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >OpenChamber Kanban</a
+                  >
+                </h3>
+                <span class="lang">JavaScript</span>
+              </div>
+              <p class="card-desc">
+                One queue for people and agents: rail panel, full-screen board,
+                and host dispatcher.
+              </p>
+              <ul class="tags">
+                <li>kanban</li>
+                <li>openchamber</li>
+                <li>workflow</li>
+              </ul>
+              <div class="card-foot">
+                <span class="stat" data-stat="stars">1 star</span>
+                <span class="stat" data-stat="updated">Updated 23 Dec 2026</span>
+                <a
+                  class="card-link"
+                  href="https://github.com/naranor/openchamber-kanban-flow"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repository</a
+                >
+              </div>
+            </article>
+
+            <article class="card" data-repo="openchamber-superspec">
+              <div class="card-top">
+                <h3>
+                  <a
+                    href="https://github.com/naranor/openchamber-superspec"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >SuperSpec</a
+                  >
+                </h3>
+                <span class="lang">JavaScript</span>
+              </div>
+              <p class="card-desc">
+                SuperSpec board for OpenChamber, a fork of
+                jaythomasonprojects/openchamber-openspec by Jay Thomason.
+              </p>
+              <ul class="tags">
+                <li>openchamber</li>
+                <li>superspec</li>
+                <li>fork</li>
+              </ul>
+              <div class="card-foot">
+                <span class="stat" data-stat="stars">1 star</span>
+                <span class="stat" data-stat="updated">Updated 18 Dec 2026</span>
+                <a
+                  class="card-link"
+                  href="https://github.com/naranor/openchamber-superspec"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repository</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>
+        Featured work from
+        <a
+          href="https://github.com/naranor"
+          rel="noopener noreferrer"
+          target="_blank"
+          >github.com/naranor</a
+        >. Stars and dates refresh from the public GitHub API when it is
+        available.
+      </p>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
